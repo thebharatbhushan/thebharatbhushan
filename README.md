@@ -102,6 +102,9 @@ I believe technology builds experiences, while words create emotions. I enjoy ex
   <i>"Code is how I create experiences. Poetry is how I express emotions."</i>
 </p>
 
+
 <p align="center">
-  ⭐ If you like my work, consider following me on GitHub!
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1000&pause=500&color=FFD700&center=true&vCenter=true&width=30&height=30&lines=%E2%AD%90" alt="Animated Star" />
+  If you like my work, consider following me on GitHub!
 </p>
+
