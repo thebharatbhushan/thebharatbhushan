@@ -24,7 +24,7 @@
 
 I'm a passionate **Software Engineer and Web & Game Developer from India**, focused on building engaging digital experiences, interactive browser games, and scalable web applications.
 
-With 4+ years of development experience, I enjoy combining creativity with technology to transform ideas into functional, user-friendly products.
+With 5+ years of development experience, I enjoy combining creativity with technology to transform ideas into functional, user-friendly products.
 
 - 💻 Specialized in Frontend & HTML5 Game Development.
 - 🎮 Experienced in building interactive games using Phaser and PixiJS.
