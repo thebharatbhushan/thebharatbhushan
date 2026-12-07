@@ -44,7 +44,7 @@ With 5+ years of development experience, I enjoy combining creativity with techn
 
 ### Game Development
 <p>
-  <img src="https://skillicons.dev/icons?i=phaser,threejs" />
+  <img src="https://canada1.discourse-cdn.com/flex035/uploads/threejs/optimized/2X/e/e4f86d2200d2d35c30f7b1494e96b9595ebc2751_2_1016x1024.png" />
   <img src="https://img.shields.io/badge/PixiJS-E72264?style=for-the-badge&logo=pixijs&logoColor=white" />
   <img src="https://img.shields.io/badge/CreateJS-FF6600?style=for-the-badge&logoColor=white" />
 </p>
