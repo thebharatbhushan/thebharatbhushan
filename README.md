@@ -105,16 +105,7 @@ I believe technology builds experiences, while words create emotions. I enjoy ex
 
 
 <p align="center">
-  <table align="center">
-    <tr>
-      <td>
-        <img src="https://readme-typing-svg.demolab.com?font=Arial&size=20&duration=800&pause=300&color=FFD700&width=30&height=30&lines=%E2%AD%90" alt="Star" />
-      </td>
-      <td>
-        If you like my work, consider following me on GitHub!
-      </td>
-    </tr>
-  </table>
+  ⭐ If you like my work, consider following me on GitHub!
 </p>
 
 
