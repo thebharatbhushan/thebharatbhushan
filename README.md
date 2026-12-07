@@ -43,12 +43,13 @@ With 5+ years of development experience, I enjoy combining creativity with techn
 </p>
 
 ### Game Development
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="45" height="45" alt="Three.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/phaser/phaser-original.svg" width="45" height="45" alt="Phaser" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pixijs/pixijs-original.svg" width="45" height="45" alt="PixiJS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/createjs/createjs-original.svg" width="45" height="45" alt="CreateJS" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/threedotjs/000000" width="45" height="45" alt="Three.js" />
+  <img src="https://cdn.simpleicons.org/phaser/2F8D46" width="45" height="45" alt="Phaser" />
+  <img src="https://cdn.simpleicons.org/pixijs/E72264" width="45" height="45" alt="PixiJS" />
+  <img src="https://cdn.simpleicons.org/createjs/FF6600" width="45" height="45" alt="CreateJS" />
 </p>
+
 
 
 
