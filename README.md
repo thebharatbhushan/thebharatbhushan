@@ -43,15 +43,12 @@ With 5+ years of development experience, I enjoy combining creativity with techn
 </p>
 
 ### Game Development
-<p align="left">
-  <img src="https://cdn.simpleicons.org/threedotjs/000000" width="45" height="45" alt="Three.js" />
-  <img src="https://cdn.simpleicons.org/phaser/2F8D46" width="45" height="45" alt="Phaser" />
-  <img src="https://cdn.simpleicons.org/pixijs/E72264" width="45" height="45" alt="PixiJS" />
-  <img src="https://cdn.simpleicons.org/createjs/FF6600" width="45" height="45" alt="CreateJS" />
+<p>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Phaser-2F8D46?style=for-the-badge&logo=phaser&logoColor=white" />
+  <img src="https://img.shields.io/badge/PixiJS-E72264?style=for-the-badge&logo=pixijs&logoColor=white" />
+  <img src="https://img.shields.io/badge/CreateJS-FF6600?style=for-the-badge&logoColor=white" />
 </p>
-
-
-
 
 ### Backend & Database
 <p>
