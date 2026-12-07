@@ -103,8 +103,18 @@ I believe technology builds experiences, while words create emotions. I enjoy ex
 </p>
 
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1000&pause=500&color=FFD700&center=true&vCenter=true&width=30&height=30&lines=%E2%AD%90" alt="Animated Star" />
-  If you like my work, consider following me on GitHub!
+  <table align="center">
+    <tr>
+      <td>
+        <img src="https://readme-typing-svg.demolab.com?font=Arial&size=20&duration=800&pause=300&color=FFD700&width=30&height=30&lines=%E2%AD%90" alt="Star" />
+      </td>
+      <td>
+        If you like my work, consider following me on GitHub!
+      </td>
+    </tr>
+  </table>
 </p>
+
 
